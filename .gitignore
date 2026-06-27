@@ -1,0 +1,46 @@
+# ===== OS / IDE / 工具 =====
+.DS_Store
+Thumbs.db
+.claude/
+.idea/
+.vscode/
+*.swp
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== 训练输出 / 模型权重（不上传）=====
+runs/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.log
+*.tfevents.*
+
+# ===== 数据 / WSI / 图像 / 压缩包（不上传）=====
+*.ndpi
+*.svs
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.pb
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# 大型 patch / 数据目录
+KI672_L0_patches_640/
+KI67_patches_640/
+patch/
+qupath-extension-cellpose*/
+
+# 其它二进制 / 文档
+新月体论文
